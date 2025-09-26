@@ -28,15 +28,11 @@ class GridViewBuilder extends StatelessWidget {
           return Container(
             //width: 200,
             color: Colors.deepOrange[100 * ((index % 8) + 1)],
-            child: Center(
-              child: Text("Grid Item ${ index + 1 }",
-                style: TextStyle(
-                  fontSize: 25,
-                  fontWeight: FontWeight.bold,
-                  color: Colors.white,
-                ),
-              ),
-            ),
+           child: Column(
+             children: [
+
+             ],
+           ),
           );
         },
       ),

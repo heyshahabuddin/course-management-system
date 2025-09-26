@@ -79,7 +79,7 @@ class CourseItem extends StatelessWidget {
             ),
           ),
 
-          Spacer(),
+          //Spacer(),
 
           // Full-width Button
           Padding(
